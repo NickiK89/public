@@ -126,3 +126,30 @@ converted_float = float(my_str_float)
 
 print(converted_int, type(converted_int)) # 45 <class 'int'>
 print(converted_float, type(converted_float)) # 7.8 <class 'float'>
+
+# infinity
+infinity = float('inf')
+print(infinity) # inf
+print(type(infinity)) # <class 'float'>
+
+# round
+my_int_1 = 4.798
+my_int_2 = 4.253
+
+rounded_int_1 = round(my_int_1)     # Round to zero decimal places
+rounded_int_2 = round(my_int_2, 1)  # Round to one decimal place
+
+print(rounded_int_1) # 5
+print(rounded_int_2) # 4.3
+
+# absolute value
+num = -15
+absolute_value = abs(num)
+print(absolute_value) # 15
+
+# pow raises a number to the power of another number
+result_1 = pow(2, 3) # Equivalent to 2^3
+print(result_1) # 8
+
+result_2 = pow(2, 3, 5) # Equivalent to (2^3) % 5
+print(result_2) # 3
