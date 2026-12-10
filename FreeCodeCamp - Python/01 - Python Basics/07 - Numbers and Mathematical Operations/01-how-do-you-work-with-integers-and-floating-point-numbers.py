@@ -59,3 +59,8 @@ my_float_1 = 5.4
 my_float_2 = 12.0
 float_division = my_float_1 / my_float_2
 print('Float division:', float_division)
+
+# Mixing ints and floats
+my_int = 56
+my_float = 5.4
+sum_int_and_float = my_int + my_float
